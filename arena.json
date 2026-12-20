@@ -1,0 +1,55 @@
+{
+  "_help": "Measure your real floor area and write it here in metres. (0,0) is the bottom-left corner. Targets are coloured paper squares on the floor; obstacles are boxes, books, chair legs etc.",
+  "size": 3.0,
+  "home": [
+    0.4,
+    0.4,
+    0.0
+  ],
+  "targets": {
+    "red": [
+      2.6,
+      2.6
+    ],
+    "blue": [
+      0.4,
+      2.6
+    ],
+    "green": [
+      2.6,
+      0.4
+    ]
+  },
+  "obstacles": [
+    {
+      "center": [
+        1.5,
+        1.5
+      ],
+      "size": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "center": [
+        0.9,
+        2.0
+      ],
+      "size": [
+        0.3,
+        0.3
+      ]
+    },
+    {
+      "center": [
+        2.3,
+        1.1
+      ],
+      "size": [
+        0.3,
+        0.3
+      ]
+    }
+  ]
+}

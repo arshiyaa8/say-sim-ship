@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+assets/demo_*.gif
+.DS_Store
